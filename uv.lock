@@ -3,11 +3,11 @@ revision = 5
 requires-python = ">=3.11"
 resolution-markers = [
     "python_full_version >= '3.12' and extra != 'group-18-django-minify-html-django52' and extra != 'group-18-django-minify-html-django60' and extra == 'group-18-django-minify-html-django61'",
-    "python_full_version < '3.12' and extra != 'group-18-django-minify-html-django52' and extra != 'group-18-django-minify-html-django60' and extra == 'group-18-django-minify-html-django61'",
     "python_full_version >= '3.12' and extra != 'group-18-django-minify-html-django52' and extra == 'group-18-django-minify-html-django60' and extra != 'group-18-django-minify-html-django61'",
+    "python_full_version >= '3.12' and extra != 'group-18-django-minify-html-django52' and extra != 'group-18-django-minify-html-django60' and extra != 'group-18-django-minify-html-django61'",
+    "python_full_version < '3.12' and extra != 'group-18-django-minify-html-django52' and extra != 'group-18-django-minify-html-django60' and extra == 'group-18-django-minify-html-django61'",
     "python_full_version < '3.12' and extra != 'group-18-django-minify-html-django52' and extra == 'group-18-django-minify-html-django60' and extra != 'group-18-django-minify-html-django61'",
     "extra == 'group-18-django-minify-html-django52' and extra != 'group-18-django-minify-html-django60' and extra != 'group-18-django-minify-html-django61'",
-    "python_full_version >= '3.12' and extra != 'group-18-django-minify-html-django52' and extra != 'group-18-django-minify-html-django60' and extra != 'group-18-django-minify-html-django61'",
     "python_full_version < '3.12' and extra != 'group-18-django-minify-html-django52' and extra != 'group-18-django-minify-html-django60' and extra != 'group-18-django-minify-html-django61'",
 ]
 conflicts = [[
@@ -173,7 +173,7 @@ resolution-markers = [
 dependencies = [
     { name = "asgiref", marker = "python_full_version < '3.12' or extra == 'group-18-django-minify-html-django52' or (extra == 'group-18-django-minify-html-django60' and extra == 'group-18-django-minify-html-django61')" },
     { name = "sqlparse", marker = "python_full_version < '3.12' or extra == 'group-18-django-minify-html-django52' or (extra == 'group-18-django-minify-html-django60' and extra == 'group-18-django-minify-html-django61')" },
-    { name = "tzdata", marker = "(python_full_version < '3.12' and sys_platform == 'win32') or (sys_platform == 'win32' and extra == 'group-18-django-minify-html-django52') or (extra == 'group-18-django-minify-html-django52' and extra == 'group-18-django-minify-html-django60') or (extra == 'group-18-django-minify-html-django52' and extra == 'group-18-django-minify-html-django61') or (extra == 'group-18-django-minify-html-django60' and extra == 'group-18-django-minify-html-django61')" },
+    { name = "tzdata", marker = "python_full_version < '3.12' and sys_platform == 'win32' or sys_platform == 'win32' and extra == 'group-18-django-minify-html-django52' or extra == 'group-18-django-minify-html-django52' and (extra == 'group-18-django-minify-html-django60' or extra == 'group-18-django-minify-html-django61') or extra == 'group-18-django-minify-html-django60' and extra == 'group-18-django-minify-html-django61'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/85/fe/79e692b430c7721bf4b812c328bfe687e73e3f28f56611a6a18a97e887cc/django-5.2.18.tar.gz", hash = "sha256:461c5dd06d2ea16bd5ca37d3f46e4def1d6b0fe7588c6f4e2119517bb0af8b2d", size = 10910238, upload-time = "2026-10-06T13:01:09.371Z" }
 wheels = [
@@ -188,9 +188,9 @@ resolution-markers = [
     "python_full_version >= '3.12'",
 ]
 dependencies = [
-    { name = "asgiref", marker = "(python_full_version >= '3.12' and extra == 'group-18-django-minify-html-django60') or (extra == 'group-18-django-minify-html-django52' and extra == 'group-18-django-minify-html-django60') or (extra == 'group-18-django-minify-html-django52' and extra == 'group-18-django-minify-html-django61') or (extra == 'group-18-django-minify-html-django60' and extra == 'group-18-django-minify-html-django61')" },
-    { name = "sqlparse", marker = "(python_full_version >= '3.12' and extra == 'group-18-django-minify-html-django60') or (extra == 'group-18-django-minify-html-django52' and extra == 'group-18-django-minify-html-django60') or (extra == 'group-18-django-minify-html-django52' and extra == 'group-18-django-minify-html-django61') or (extra == 'group-18-django-minify-html-django60' and extra == 'group-18-django-minify-html-django61')" },
-    { name = "tzdata", marker = "(python_full_version >= '3.12' and sys_platform == 'win32' and extra == 'group-18-django-minify-html-django60') or (extra == 'group-18-django-minify-html-django52' and extra == 'group-18-django-minify-html-django60') or (extra == 'group-18-django-minify-html-django52' and extra == 'group-18-django-minify-html-django61') or (extra == 'group-18-django-minify-html-django60' and extra == 'group-18-django-minify-html-django61')" },
+    { name = "asgiref", marker = "python_full_version >= '3.12' and extra == 'group-18-django-minify-html-django60' or extra == 'group-18-django-minify-html-django52' and (extra == 'group-18-django-minify-html-django60' or extra == 'group-18-django-minify-html-django61') or extra == 'group-18-django-minify-html-django60' and extra == 'group-18-django-minify-html-django61'" },
+    { name = "sqlparse", marker = "python_full_version >= '3.12' and extra == 'group-18-django-minify-html-django60' or extra == 'group-18-django-minify-html-django52' and (extra == 'group-18-django-minify-html-django60' or extra == 'group-18-django-minify-html-django61') or extra == 'group-18-django-minify-html-django60' and extra == 'group-18-django-minify-html-django61'" },
+    { name = "tzdata", marker = "python_full_version >= '3.12' and sys_platform == 'win32' and extra == 'group-18-django-minify-html-django60' or extra == 'group-18-django-minify-html-django52' and (extra == 'group-18-django-minify-html-django60' or extra == 'group-18-django-minify-html-django61') or extra == 'group-18-django-minify-html-django60' and extra == 'group-18-django-minify-html-django61'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/13/1f/e4c69ec67bedee10428875a44b8b4554d0448a264b50298bfa63d2162708/django-6.0.9.tar.gz", hash = "sha256:8ce037c971f421cfb47d38c097ca233a8f6dd42d9e9501a37e02dd7d08c5cb3f", size = 10955325, upload-time = "2026-10-06T12:57:57.479Z" }
 wheels = [
@@ -205,9 +205,9 @@ resolution-markers = [
     "python_full_version >= '3.12'",
 ]
 dependencies = [
-    { name = "asgiref", marker = "(python_full_version >= '3.12' and extra != 'group-18-django-minify-html-django52' and extra != 'group-18-django-minify-html-django60') or (extra == 'group-18-django-minify-html-django52' and extra == 'group-18-django-minify-html-django60') or (extra == 'group-18-django-minify-html-django52' and extra == 'group-18-django-minify-html-django61') or (extra == 'group-18-django-minify-html-django60' and extra == 'group-18-django-minify-html-django61')" },
-    { name = "sqlparse", marker = "(python_full_version >= '3.12' and extra != 'group-18-django-minify-html-django52' and extra != 'group-18-django-minify-html-django60') or (extra == 'group-18-django-minify-html-django52' and extra == 'group-18-django-minify-html-django60') or (extra == 'group-18-django-minify-html-django52' and extra == 'group-18-django-minify-html-django61') or (extra == 'group-18-django-minify-html-django60' and extra == 'group-18-django-minify-html-django61')" },
-    { name = "tzdata", marker = "(python_full_version >= '3.12' and sys_platform == 'win32' and extra != 'group-18-django-minify-html-django52' and extra != 'group-18-django-minify-html-django60') or (extra == 'group-18-django-minify-html-django52' and extra == 'group-18-django-minify-html-django60') or (extra == 'group-18-django-minify-html-django52' and extra == 'group-18-django-minify-html-django61') or (extra == 'group-18-django-minify-html-django60' and extra == 'group-18-django-minify-html-django61')" },
+    { name = "asgiref", marker = "python_full_version >= '3.12' and extra != 'group-18-django-minify-html-django52' and extra != 'group-18-django-minify-html-django60' or extra == 'group-18-django-minify-html-django52' and (extra == 'group-18-django-minify-html-django60' or extra == 'group-18-django-minify-html-django61') or extra == 'group-18-django-minify-html-django60' and extra == 'group-18-django-minify-html-django61'" },
+    { name = "sqlparse", marker = "python_full_version >= '3.12' and extra != 'group-18-django-minify-html-django52' and extra != 'group-18-django-minify-html-django60' or extra == 'group-18-django-minify-html-django52' and (extra == 'group-18-django-minify-html-django60' or extra == 'group-18-django-minify-html-django61') or extra == 'group-18-django-minify-html-django60' and extra == 'group-18-django-minify-html-django61'" },
+    { name = "tzdata", marker = "python_full_version >= '3.12' and sys_platform == 'win32' and extra != 'group-18-django-minify-html-django52' and extra != 'group-18-django-minify-html-django60' or extra == 'group-18-django-minify-html-django52' and (extra == 'group-18-django-minify-html-django60' or extra == 'group-18-django-minify-html-django61') or extra == 'group-18-django-minify-html-django60' and extra == 'group-18-django-minify-html-django61'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/89/24/20d187a22ac821288b53c53b8f696019dcb0c7b4f973f052ade19392c74d/django-6.1.2.tar.gz", hash = "sha256:a1e92451ccb8b514e91bbb3b6d186d20b4030558f116b5d9de6535455ff210b7", size = 11251425, upload-time = "2026-10-06T12:53:29.622Z" }
 wheels = [
@@ -216,13 +216,13 @@ wheels = [
 
 [[package]]
 name = "django-minify-html"
-version = "1.14.0"
+version = "1.15.0"
 source = { editable = "." }
 dependencies = [
     { name = "asgiref" },
     { name = "django", version = "5.2.18", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12' or extra == 'group-18-django-minify-html-django52' or (extra == 'group-18-django-minify-html-django60' and extra == 'group-18-django-minify-html-django61')" },
-    { name = "django", version = "6.0.9", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.12' and extra == 'group-18-django-minify-html-django60') or (extra == 'group-18-django-minify-html-django52' and extra == 'group-18-django-minify-html-django60') or (extra == 'group-18-django-minify-html-django52' and extra == 'group-18-django-minify-html-django61') or (extra == 'group-18-django-minify-html-django60' and extra == 'group-18-django-minify-html-django61')" },
-    { name = "django", version = "6.1.2", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.12' and extra != 'group-18-django-minify-html-django52' and extra != 'group-18-django-minify-html-django60') or (extra == 'group-18-django-minify-html-django52' and extra == 'group-18-django-minify-html-django60') or (extra == 'group-18-django-minify-html-django52' and extra == 'group-18-django-minify-html-django61') or (extra == 'group-18-django-minify-html-django60' and extra == 'group-18-django-minify-html-django61')" },
+    { name = "django", version = "6.0.9", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12' and extra == 'group-18-django-minify-html-django60' or extra == 'group-18-django-minify-html-django52' and (extra == 'group-18-django-minify-html-django60' or extra == 'group-18-django-minify-html-django61') or extra == 'group-18-django-minify-html-django60' and extra == 'group-18-django-minify-html-django61'" },
+    { name = "django", version = "6.1.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12' and extra != 'group-18-django-minify-html-django52' and extra != 'group-18-django-minify-html-django60' or extra == 'group-18-django-minify-html-django52' and (extra == 'group-18-django-minify-html-django60' or extra == 'group-18-django-minify-html-django61') or extra == 'group-18-django-minify-html-django60' and extra == 'group-18-django-minify-html-django61'" },
     { name = "minify-html" },
 ]
 
@@ -338,7 +338,7 @@ name = "pytest"
 version = "9.1.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "colorama", marker = "sys_platform == 'win32' or (extra == 'group-18-django-minify-html-django52' and extra == 'group-18-django-minify-html-django60') or (extra == 'group-18-django-minify-html-django52' and extra == 'group-18-django-minify-html-django61') or (extra == 'group-18-django-minify-html-django60' and extra == 'group-18-django-minify-html-django61')" },
+    { name = "colorama", marker = "sys_platform == 'win32'" },
     { name = "iniconfig" },
     { name = "packaging" },
     { name = "pluggy" },
