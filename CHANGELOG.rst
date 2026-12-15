@@ -2,6 +2,13 @@
 Changelog
 =========
 
+Unreleased
+----------
+
+* Mark project as no longer maintained.
+
+  I'm no longer maintaining this package because HTML minification provides too little benefit over HTTP compression (see `django-http-compression <https://pypi.org/project/django-http-compression/>`__), and the upstream minifier sometimes has bugs and sits unmaintained, as of Dec 2026.
+
 1.15.0 (2026-12-15)
 -------------------
 

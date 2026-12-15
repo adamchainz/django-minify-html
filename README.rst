@@ -22,7 +22,8 @@ Use `minify-html <https://github.com/wilsonzlin/minify-html>`__, the extremely f
 
 ----
 
-**Work smarter and faster** with my book `Boost Your Django DX <https://adamchainz.gumroad.com/l/byddx>`__ which covers many ways to improve your development experience.
+**Unmaintained:** I'm no longer maintaining this package because HTML minification provides too little benefit over HTTP compression (see `django-http-compression <https://pypi.org/project/django-http-compression/>`__), and the upstream minifier sometimes has bugs and sits unmaintained, as of Dec 2026.
+If you want to continue maintenance please contact me.
 
 ----
 
