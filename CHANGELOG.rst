@@ -2,8 +2,8 @@
 Changelog
 =========
 
-Unreleased
-----------
+1.15.1 (2026-12-15)
+-------------------
 
 * Mark project as no longer maintained.
 
